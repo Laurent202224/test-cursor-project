@@ -11,7 +11,7 @@ def get_prime_numbers(n):
     if n < 1:
         raise ValueError("n must be a positive integer")
     count = 0
-    num = 2
+    nu = 2
     while True:
         for i in range(2, int(num ** 0.5) + 1):
             if num % i == 0:
